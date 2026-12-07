@@ -1,3 +1,10 @@
+Third-party material shipped with the app
+
+vendor/ffmpeg-bundle.js
+  @ffmpeg/core 0.12.10 (FFmpeg compiled to WebAssembly, https://github.com/ffmpegwasm/ffmpeg.wasm) - GPL-2.0-or-later
+  Licence text: https://www.gnu.org/licenses/old-licenses/gpl-2.0.txt
+  Corresponding source: https://github.com/ffmpegwasm/ffmpeg.wasm (tag v12.10 build scripts and the sources they fetch)
+
 Third-party material built into index.html
 
 Fonts (converted to bitmap data; Cyrillic/Kazakh glyphs added or composed where missing)
